@@ -318,14 +318,9 @@ Ein Bausatz enthält die vorbestückte Platine und alle weiteren Einzelteile, di
   <td>1<br>1<br>1</td>
   <td>Gehäuse des Hauptgeräts</td>
   <td>
-    <!-- TODO: USE THIS AFTER MERGE TO MAINLINE REPO
-    <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/ProCase/ProCaseBottom.stl">MainCaseBottom</a><br>
-    <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/ProCase/ProCaseTop.stl">MainCaseTop</a><br>
-    <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/ProCase/ProCaseSlideCover.stl">MainCaseSlideCover</a>
-    -->
-    <a href="https://github.com/FabianSchwartau/OBSPro/blob/main/mechanics/MainCaseBottom.stl">ProCaseBottom</a><br>
-    <a href="https://github.com/FabianSchwartau/OBSPro/blob/main/mechanics/MainCaseTop.stl">ProCaseTop</a><br>
-    <a href="https://github.com/FabianSchwartau/OBSPro/blob/main/mechanics/MainCaseSlideCover.stl">ProCaseSlideCover</a>
+    <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/ProCase/ProCaseBottom.stl">ProCaseBottom</a><br>
+    <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/ProCase/ProCaseTop.stl">ProCaseTop</a><br>
+    <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/ProCase/ProCaseSlideCover.stl">ProCaseSlideCover</a>
   </td>
 </tr>
 <tr>
@@ -335,10 +330,7 @@ Ein Bausatz enthält die vorbestückte Platine und alle weiteren Einzelteile, di
     <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/DisplayCase/DisplayCableStrainRelief.stl">DisplayCaseStrainRelief</a><br>
     <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/DisplayCase/DisplayCaseBottom.stl">DisplayCaseBottom</a><br>
     entweder <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/DisplayCase/DisplayCaseTop.stl">DisplayCaseTop</a><br>
-    <!-- TODO: USE THIS AFTER MERGE TO MAINLINE REPO
     oder <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/DisplayCase/DisplayCaseTopLarge.stl">DisplayCaseTopLarge</a><br>
-    -->
-    oder <a href="https://github.com/Prismary/OpenBikeSensor3dPrintableCase/blob/14a1be595ee1ea29dbd748a9c77a316c3559e5a9/export/DisplayCase/DisplayCaseTopLarge.stl">DisplayCaseTopLarge</a><br>
     <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/Mounting/HandlebarRail.stl">HandlebarRail</a>
   </td>
 </tr>
