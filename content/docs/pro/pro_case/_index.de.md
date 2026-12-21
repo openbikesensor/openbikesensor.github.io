@@ -23,12 +23,10 @@ Die Links führen jeweils zur Quelldatei (Autodesk FUSION) und zum STL-Export f�
 GitHub in der neuesten Version als ZIP-Archiv. Darin finden sich im Ordner
 `export` alle Dateien für den 3D-Druck:
 
-<!--
+
 <div class="text-center my-4">
-<a class="btn btn-primary btn-lg" href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/releases/download/v0.3.63/OpenBikeSensor3DPrintableCase-stl-v0.3.63.zip">Alles herunterladen</a>
+<a class="btn btn-primary btn-lg" href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/releases/download/v0.3.85/OpenBikeSensor3DPrintableCase-stl-v0.3.85.zip">Alles herunterladen</a>
 </div>
--->
-⚠️ Gesamtdownload für OBS Pro noch nicht verfügbar
 
 {{% alert title="Achtung: Kompatibilität zwischen Versionen" color="warning" %}}
 Wir halten die Teile zu Halterungen älterer Versionen kompatibel, aber Teile für ein Geräteelement (z.B. Gehäuse und Deckel, Einzelteile der Displayeinheit, die verschiedenen 
@@ -60,12 +58,8 @@ genug, dass sie auch für den OpenBikeSensor Pro relevant sind.
   </td>
   <td><b>ProCase/ProCaseBottom</b><br>Das Hauptgehäuse, in dem die Elektronik untergebracht ist.</td>
   <td>
-    <!-- TODO: USE THIS AFTER MERGE TO MAINLINE REPO
     <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/src/ProCase/ProCaseBottom.f3d">FUSION</a>, 
     <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/ProCase/ProCaseBottom.stl?raw=true">STL</a>
-    -->
-    <a href="https://github.com/FabianSchwartau/OBSPro/blob/main/mechanics/MainCaseBottom.f3d">FUSION</a>, 
-    <a href="https://github.com/FabianSchwartau/OBSPro/blob/main/mechanics/MainCaseBottom.stl">STL</a>
   </td>
 </tr>
 <tr>
@@ -76,12 +70,8 @@ genug, dass sie auch für den OpenBikeSensor Pro relevant sind.
   </td>
   <td><b>ProCase/ProCaseTop</b><br>Der Deckel für das Hauptgehäuse.</td>
   <td>
-    <!-- TODO: USE THIS AFTER MERGE TO MAINLINE REPO
     <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/src/ProCase/ProCaseTop.f3d">FUSION</a>, 
     <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/ProCase/ProCaseTop.stl?raw=true">STL</a>
-    -->
-    <a href="https://github.com/FabianSchwartau/OBSPro/blob/main/mechanics/MainCaseTop.f3d">FUSION</a>, 
-    <a href="https://github.com/FabianSchwartau/OBSPro/blob/main/mechanics/MainCaseTop.stl">STL</a>
   </td>
 </tr>
 <tr>
@@ -92,12 +82,9 @@ genug, dass sie auch für den OpenBikeSensor Pro relevant sind.
   </td>
   <td><b>ProCase/ProCaseSlideCover</b><br>Bewegliche Abdeckung für die SD-Karte und den USB-C Port.</td>
   <td>
-    <!-- TODO: USE THIS AFTER MERGE TO MAINLINE REPO
     <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/src/ProCase/ProCaseSlideCover.f3d">FUSION</a>, 
     <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/ProCase/ProCaseSlideCover.stl?raw=true">STL</a>
-    -->
-    <a href="https://github.com/FabianSchwartau/OBSPro/blob/main/mechanics/MainCaseSlideCover.f3d">FUSION</a>, 
-    <a href="https://github.com/FabianSchwartau/OBSPro/blob/main/mechanics/MainCaseSlideCover.stl">STL</a>
+
   </td>
 </tr>
 </tbody>
@@ -114,10 +101,9 @@ Die Displayeinheiten von den Pro- und Classic-Varianten sind identisch. Hast du 
 {{< 3dpart name="DisplayCase/DisplayCaseBottom">}}Die untere Hälfte des Displaygehäuses.{{< /3dpart >}}
 {{< 3dpart name="DisplayCase/DisplayCaseTop">}}Die obere Hälfte des Displaygehäuses.<br><br>
     <b>ACHTUNG: </b>Für das Display von <a href="https://www.lcsc.com/product-detail/C5248080.html">LCSC</a> ist die Variante
-    <a href="https://github.com/Prismary/OpenBikeSensor3dPrintableCase/blob/14a1be595ee1ea29dbd748a9c77a316c3559e5a9/export/DisplayCase/DisplayCaseTopLarge.stl">DisplayCaseTopLarge</a> notwendig!
-    <!-- TODO: USE THIS AFTER MERGE TO MAINLINE REPO
-    <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/DisplayCase/DisplayCaseTopLarge.stl">DisplayCaseTopLarge</a> notwendig!
-    -->
+
+    <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/DisplayCase/DisplayCaseTopLarge.stl">DisplayCaseTopLarge</a>  und <a href="https://github.com/openbikesensor/OpenBikeSensor3dPrintableCase/blob/main/export/DisplayCase/DisplayCaseBottomLarge.stl">DisplayCaseBottomLarge</a> notwendig!
+    
 {{< /3dpart >}}
 {{< /3dpart-table >}}
 
